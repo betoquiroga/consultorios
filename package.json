@@ -12,10 +12,10 @@
     "@supabase/supabase-js": "^2.81.1",
     "@tanstack/react-query": "^5.90.9",
     "lucide-react": "^0.553.0",
-    "next": "16.0.3",
+    "next": "16.0.7",
     "openai": "^6.9.0",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
     "react-hot-toast": "^2.6.0"
   },
   "devDependencies": {
